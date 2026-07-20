@@ -10,19 +10,39 @@
 
 ---
 
-### 🛠️ Ecosystem
+### 💻 Stack Trace
 
-I don't specialize in just one ecosystem. I build cross-platform mobile experiences, dive deep into datasets, and train neural networks depending on what the problem requires.
+```yaml
+Client-Side:
+  - Flutter Applications
+  - Streamlit Apps
 
-```text
-● Mobile Development      [ Flutter / Java ]
-● Data & Intelligence     [ Python / Pandas / Scikit-Learn / TensorFlow ]
-● Visualization           [ Seaborn ]
+Back-End & Infra:
+  - FastAPI Backends
+  - AWS / Bedrock Experiments
+
+Intelligence & Logic:
+  - RAG Systems & AI Agents
+  - CNN & ML Projects
+  - Simulation Engines
 ```
 
 ---
 
-### 📊 Baseline
+### 🛠️ Core Toolkit
+
+<p align="left">
+  <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://vectorlogo.zone" alt="flutter" width="35" height="35" valign="middle"/></a>
+  <a href="https://python.org" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="python" width="35" height="35" valign="middle"/></a>
+  <a href="https://java.com" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="java" width="35" height="35" valign="middle"/></a>
+  <a href="https://pydata.org" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="pandas" width="35" height="35" valign="middle"/></a>
+  <a href="https://scikit-learn.org" target="_blank" rel="noreferrer"><img src="https://wikimedia.org" alt="scikit_learn" width="35" height="35" valign="middle"/></a>
+  <a href="https://tensorflow.org" target="_blank" rel="noreferrer"><img src="https://vectorlogo.zone" alt="tensorflow" width="35" height="35" valign="middle"/></a>
+</p>
+
+---
+
+### 📊 Telemetry
 
 <p align="center">
   <img src="https://vercel.app" width="48%" />
