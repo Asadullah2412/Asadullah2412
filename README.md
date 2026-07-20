@@ -1,178 +1,241 @@
-```bash
-██████╗ ██╗   ██╗███████╗██╗      ██████╗ ██████╗ ███████╗██████╗
-██╔══██╗██║   ██║██╔════╝██║     ██╔═══██╗██╔══██╗██╔════╝██╔══██╗
-██║  ██║██║   ██║█████╗  ██║     ██║   ██║██████╔╝█████╗  ██████╔╝
-██║  ██║██║   ██║██╔══╝  ██║     ██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗
-██████╔╝╚██████╔╝███████╗███████╗╚██████╔╝██║     ███████╗██║  ██║
-╚═════╝  ╚═════╝ ╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝
+<div align="center">
 
-NEURAL ID : ASAD-2412
-LOCATION  : UNKNOWN
-TIMESTAMP : 18.07.2077
-STATUS    : ONLINE
+# BRIDGES
+
+### UNITED CITIES OF AMERICA
+
+```
+Initializing Chiral Network...
+
+███████████████████████
+
+Connection Established.
 ```
 
-# // INITIALIZING PROFILE...
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=8CCAF7&center=true&vCenter=true&width=650&lines=Welcome+back,+Porter.;Cargo+Verified.;Chiral+Bandwidth+Stable.;Preparing+Delivery..." />
 
-```yaml
-Identity:
-    Name: Mohammad Asadullah
-    Occupation: Developer
-    Affiliation: Independent
-    Threat Level: Moderate
-    Clearance: Ω
+</div>
 
-Mission:
-    Build impossible things.
-    Learn everything.
-    Leave behind code worth remembering.
+---
+
+# Porter Information
+
+```
+Porter ID     : ASAD-2412
+
+Name          : Mohammad Asadullah
+
+Occupation    : Developer
+
+Affiliation   : Independent
+
+Current Route : Unknown
+
+Cargo Status  : Stable
+
+Condition     : Keep On Keeping On.
 ```
 
 ---
 
-# > whoami
+# Cargo Manifest
 
-```console
-Developer.
+> Every project is another delivery.
 
-Not because I know everything.
+```
+□ Artificial Intelligence
 
-Because I refuse to stop learning.
+□ Multi-Agent Systems
 
-Artificial Intelligence.
-Distributed Systems.
-Backend.
-Flutter.
-Simulation.
-Computer Vision.
-RAG.
-Robotics.
+□ Retrieval-Augmented Generation
 
-If humanity invents a new field tomorrow,
-I'll probably be building in it next week.
+□ Flutter Applications
+
+□ Backend Infrastructure
+
+□ Computer Vision
+
+□ Simulation Systems
+
+□ Cloud Computing
+
+□ Embedded Intelligence
 ```
 
 ---
 
-# Neural Stack
+# Cargo Weight
 
-```txt
-███████████████████████████████████████████████
+```text
+Python               ████████████████ 98%
 
-PYTHON               ████████████████████ 98%
-FLUTTER              ██████████████████   96%
-FASTAPI              ███████████████      90%
-LANGCHAIN            █████████████        85%
-AWS                  ████████████         82%
-SQL                  ███████████          80%
-DOCKER               █████████            76%
-TENSORFLOW           ███████████████      90%
-OPENCV               ███████████          81%
-LINUX                ███████████          84%
-GIT                  ██████████████       92%
+Flutter              ███████████████ 95%
+
+FastAPI              ██████████████ 91%
+
+TensorFlow           █████████████ 90%
+
+LangChain            ███████████ 84%
+
+Docker               █████████ 78%
+
+AWS                  ████████ 80%
+
+Git                  █████████████ 93%
 ```
 
 ---
 
-# Current Operations
+# Delivery History
 
-```diff
-+ Multi-Agent AI Systems
-+ Retrieval Augmented Generation
-+ Intelligent Simulations
-+ Backend Architectures
-+ Computer Vision
-+ Embedded Intelligence
-+ Automation
-+ Knowledge Systems
+```
+✔ Pneumonia Detection AI
+
+Delivered.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ Plant Intelligence
+
+Delivered.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ NPC Civilization Simulation
+
+In Transit.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ RAG Knowledge Systems
+
+In Transit.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ Multi-Agent Experiments
+
+Under Construction.
 ```
 
 ---
 
-# Memory Archive
-
-```
-> Pneumonia Detection AI
-STATUS : COMPLETE
-
-> Plant Intelligence System
-STATUS : ONLINE
-
-> NPC Civilization Simulation
-STATUS : EVOLVING
-
-> YouTube Knowledge Engine
-STATUS : ACTIVE
-
-> Amazon Bedrock Experiments
-STATUS : CLASSIFIED
-
-> RAG Systems
-STATUS : EXPANDING
-```
-
----
-
-# Philosophy
+# Cargo Philosophy
 
 ```python
-while alive:
+
+while True:
+
+    connect()
 
     learn()
 
     build()
 
-    fail()
+    deliver()
 
-    improve()
-
-    repeat()
 ```
 
-No certifications define me.
+I don't chase titles.
 
-No framework limits me.
+I deliver solutions.
 
-Technology changes.
+Every bug fixed.
 
-Curiosity doesn't.
+Every project completed.
+
+Every lesson learned.
+
+Another package reaches its destination.
 
 ---
 
-# Current Objective
+# Chiral Network
+
+```text
+
+Humans don't progress
+
+because they're connected.
+
+They're connected
+
+because someone builds the bridge.
 
 ```
-Develop systems that make people say
 
-"How the hell did you build this?"
+That is what I want to become.
+
+---
+
+# Current Destination
+
+```
+Destination Unknown
+
+Estimated Time
+
+∞
+```
+
+Because the destination was never the point.
+
+The next delivery is.
+
+---
+
+# Likes
+
+```
+Coffee
+
+Rain
+
+Quiet
+
+Impossible Problems
+
+Clean Architecture
+
+Learning New Things
 ```
 
 ---
 
-# Transmission
+# Dislikes
 
 ```
-If you reached this repository,
+Abandoned Projects
 
-you were never supposed to.
+Untested Code
 
-Since you're here...
+Ego
 
-Let's build something history will remember.
+Giving Up
+```
+
+---
+
+# Current Cargo
+
+```
+STATUS
+
+██████████████████░░
+
+Building systems that survive
+
+long after they're deployed.
 ```
 
 ---
 
 <div align="center">
 
-```
-█████████████████████████████████████████████
+## "Tomorrow is in your hands."
 
-      CONNECTION STABLE
+Keep on keeping on.
 
-      SEE YOU IN 2077.
-
-█████████████████████████████████████████████
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/>
 
 </div>
