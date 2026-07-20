@@ -1,53 +1,178 @@
-<div align="center">
-  <h1>Mohammad Asadullah</h1>
-  <p><i>"A jack of all trades is a master of none, but oftentimes better than a master of one."</i></p>
-  
-  <p align="center">
-    <a href="https://linkedin.com" target="blank"><img src="https://shields.io" alt="LinkedIn" /></a>
-    <a href="https://kaggle.com" target="blank"><img src="https://shields.io" alt="Kaggle" /></a>
-  </p>
-</div>
+```bash
+██████╗ ██╗   ██╗███████╗██╗      ██████╗ ██████╗ ███████╗██████╗
+██╔══██╗██║   ██║██╔════╝██║     ██╔═══██╗██╔══██╗██╔════╝██╔══██╗
+██║  ██║██║   ██║█████╗  ██║     ██║   ██║██████╔╝█████╗  ██████╔╝
+██║  ██║██║   ██║██╔══╝  ██║     ██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗
+██████╔╝╚██████╔╝███████╗███████╗╚██████╔╝██║     ███████╗██║  ██║
+╚═════╝  ╚═════╝ ╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝
 
----
+NEURAL ID : ASAD-2412
+LOCATION  : UNKNOWN
+TIMESTAMP : 18.07.2077
+STATUS    : ONLINE
+```
 
-### 💻 Stack Trace
+# // INITIALIZING PROFILE...
 
 ```yaml
-Client-Side:
-  - Flutter Applications
-  - Streamlit Apps
+Identity:
+    Name: Mohammad Asadullah
+    Occupation: Developer
+    Affiliation: Independent
+    Threat Level: Moderate
+    Clearance: Ω
 
-Back-End & Infra:
-  - FastAPI Backends
-  - AWS / Bedrock Experiments
-
-Intelligence & Logic:
-  - RAG Systems & AI Agents
-  - CNN & ML Projects
-  - Simulation Engines
+Mission:
+    Build impossible things.
+    Learn everything.
+    Leave behind code worth remembering.
 ```
 
 ---
 
-### 🛠️ Core Toolkit
+# > whoami
 
-<p align="left">
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://vectorlogo.zone" alt="flutter" width="35" height="35" valign="middle"/></a>
-  <a href="https://python.org" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="python" width="35" height="35" valign="middle"/></a>
-  <a href="https://java.com" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="java" width="35" height="35" valign="middle"/></a>
-  <a href="https://pydata.org" target="_blank" rel="noreferrer"><img src="https://githubusercontent.com" alt="pandas" width="35" height="35" valign="middle"/></a>
-  <a href="https://scikit-learn.org" target="_blank" rel="noreferrer"><img src="https://wikimedia.org" alt="scikit_learn" width="35" height="35" valign="middle"/></a>
-  <a href="https://tensorflow.org" target="_blank" rel="noreferrer"><img src="https://vectorlogo.zone" alt="tensorflow" width="35" height="35" valign="middle"/></a>
-</p>
+```console
+Developer.
+
+Not because I know everything.
+
+Because I refuse to stop learning.
+
+Artificial Intelligence.
+Distributed Systems.
+Backend.
+Flutter.
+Simulation.
+Computer Vision.
+RAG.
+Robotics.
+
+If humanity invents a new field tomorrow,
+I'll probably be building in it next week.
+```
 
 ---
 
-### 📊 Telemetry
+# Neural Stack
 
-<p align="center">
-  <img src="https://vercel.app" width="48%" />
-  <img src="https://vercel.app" width="48%" />
-</p>
+```txt
+███████████████████████████████████████████████
+
+PYTHON               ████████████████████ 98%
+FLUTTER              ██████████████████   96%
+FASTAPI              ███████████████      90%
+LANGCHAIN            █████████████        85%
+AWS                  ████████████         82%
+SQL                  ███████████          80%
+DOCKER               █████████            76%
+TENSORFLOW           ███████████████      90%
+OPENCV               ███████████          81%
+LINUX                ███████████          84%
+GIT                  ██████████████       92%
+```
 
 ---
-<p align="center"><img src="https://komarev.com" alt="views" /></p>
+
+# Current Operations
+
+```diff
++ Multi-Agent AI Systems
++ Retrieval Augmented Generation
++ Intelligent Simulations
++ Backend Architectures
++ Computer Vision
++ Embedded Intelligence
++ Automation
++ Knowledge Systems
+```
+
+---
+
+# Memory Archive
+
+```
+> Pneumonia Detection AI
+STATUS : COMPLETE
+
+> Plant Intelligence System
+STATUS : ONLINE
+
+> NPC Civilization Simulation
+STATUS : EVOLVING
+
+> YouTube Knowledge Engine
+STATUS : ACTIVE
+
+> Amazon Bedrock Experiments
+STATUS : CLASSIFIED
+
+> RAG Systems
+STATUS : EXPANDING
+```
+
+---
+
+# Philosophy
+
+```python
+while alive:
+
+    learn()
+
+    build()
+
+    fail()
+
+    improve()
+
+    repeat()
+```
+
+No certifications define me.
+
+No framework limits me.
+
+Technology changes.
+
+Curiosity doesn't.
+
+---
+
+# Current Objective
+
+```
+Develop systems that make people say
+
+"How the hell did you build this?"
+```
+
+---
+
+# Transmission
+
+```
+If you reached this repository,
+
+you were never supposed to.
+
+Since you're here...
+
+Let's build something history will remember.
+```
+
+---
+
+<div align="center">
+
+```
+█████████████████████████████████████████████
+
+      CONNECTION STABLE
+
+      SEE YOU IN 2077.
+
+█████████████████████████████████████████████
+```
+
+</div>
