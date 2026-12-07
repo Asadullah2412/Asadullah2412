@@ -125,11 +125,3 @@ I'm interested in connecting with engineers, developers, and teams working on ba
 - **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/mohammad-asadullah-a79077217/))
 
 ---
-
-\<p align="center">
-&#x20; \<i>"Wake up → Learn → Code → Debug → Repeat."\</i>
-\</p>
-
-\<p align="center">
-&#x20; Building systems, one problem at a time. 🚀
-\</p>
