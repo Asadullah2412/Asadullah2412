@@ -1,241 +1,140 @@
-<div align="center">
+# Hey, I'm Asadullah 👋
 
-<!-- # BRIDGES-->
+### Software Engineer
+Backend Engineering · AI Systems · Applied Machine Learning
 
-<!--### UNITED CITIES OF AMERICA -->
+I build backend systems and practical AI applications, with a focus on making intelligent systems useful, reliable, and deployable.
 
-```
-Initializing Chiral Network...
+My interests sit at the intersection of **backend engineering, information retrieval, and applied AI**.
 
-███████████████████████
-
-Connection Established.
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=8CCAF7&center=true&vCenter=true&width=650&lines=Welcome+back,+Porter.;Cargo+Verified.;Chiral+Bandwidth+Stable.;Preparing+Delivery..." />
-
-</div>
+Currently exploring how to build systems that go beyond prototypes — from designing APIs and managing data to integrating LLMs, retrieval pipelines, and local inference.
 
 ---
 
-# Porter Information
+## 🧑‍💻 About Me
 
-```
-Porter ID     : ASAD-2412
+- 🐍 Building with Python, FastAPI, and backend technologies.
+- 🤖 Exploring RAG architectures, LLM integrations, and agentic workflows.
+- 🏗️ Interested in system design, API architecture, and scalable applications.
+- 📱 Developing cross-platform applications with Flutter.
+- ⚙️ Learning the fundamentals of computer science, data structures, and system design.
+- 🔬 I enjoy debugging, breaking things, understanding why they fail, and building them better.
 
-Name          : Mohammad Asadullah
-
-Occupation    : Developer
-
-Affiliation   : Independent
-
-Current Route : Unknown
-
-Cargo Status  : Stable
-
-Condition     : Keep On Keeping On.
-```
+**Current focus:** Becoming a stronger backend engineer while building practical AI-powered systems.
 
 ---
 
-# Cargo Manifest
+## 🚀 Featured Projects
 
-> Every project is another delivery.
+### 🩺 RuleOut — Clinical Intelligence Assistant
 
-```
-□ Artificial Intelligence
+An evidence-grounded clinical intelligence assistant focused on pediatric healthcare.
 
-□ Multi-Agent Systems
+- Built a RAG-based medical knowledge retrieval pipeline.
+- Processed medical literature using Docling.
+- Implemented semantic chunking and embedding generation.
+- Indexed 11,489 chunks in ChromaDB.
+- Exploring local inference and Flutter desktop integration.
 
-□ Retrieval-Augmented Generation
+**Tech:** Python · ChromaDB · Docling · LangChain · Flutter · LiteRT-LM
 
-□ Flutter Applications
+[Explore the project](https://asadullah2412.github.io/RuleOut-landing-page/)
 
-□ Backend Infrastructure
+### 🍜 KuroBite — Intelligent Recipe Assistant
 
-□ Computer Vision
+A retrieval-augmented recipe application designed to turn available ingredients into useful cooking recommendations.
 
-□ Simulation Systems
+- Semantic recipe retrieval using vector embeddings.
+- FAISS-based similarity search.
+- Exploring hybrid retrieval with BM25.
+- LangGraph-based modular agent architecture.
+- LLM-powered recipe generation and evaluation.
 
-□ Cloud Computing
+**Tech:** Python · Streamlit · LangChain · LangGraph · FAISS · Hugging Face
 
-□ Embedded Intelligence
-```
+### 🛒 NovaMarket — Backend Microservices
 
----
+A microservices-based backend application exploring service separation, API gateways, and independent database architecture.
 
-# Cargo Weight
+- Separate user, product, and order services.
+- Independent service databases.
+- API gateway integration using Kong.
+- Dedicated service endpoints and routing.
 
-```text
-Python               ████████████████ 98%
+**Tech:** Python · FastAPI · PostgreSQL · Kong · Docker
 
-Flutter              ███████████████ 95%
+### 🤖 TaskPilot — AI-Assisted Task Management
 
-FastAPI              ██████████████ 91%
+An application exploring the integration of local language models with an application interface and authenticated API services.
 
-TensorFlow           █████████████ 90%
-
-LangChain            ███████████ 84%
-
-Docker               █████████ 78%
-
-AWS                  ████████ 80%
-
-Git                  █████████████ 93%
-```
-
----
-
-# Delivery History
-
-```
-✔ Pneumonia Detection AI
-
-Delivered.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-✔ Plant Intelligence
-
-Delivered.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-✔ NPC Civilization Simulation
-
-In Transit.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-✔ RAG Knowledge Systems
-
-In Transit.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-✔ Multi-Agent Experiments
-
-Under Construction.
-```
+**Tech:** Flutter · Dart · Local SLMs · REST APIs · JWT
 
 ---
 
-# Cargo Philosophy
+## 🛠️ Tech Stack
 
-```python
+### Languages
 
-while True:
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/> \</p>
 
-    connect()
+### Backend & Infrastructure
 
-    learn()
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Kong-003459?style=for-the-badge&logo=kong&logoColor=white](https://img.shields.io/badge/Kong-003459?style=for-the-badge\&logo=kong\&logoColor=white)"/>
+\</p>
 
-    build()
+### AI & Machine Learning
 
-    deliver()
+\<p>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/> \</p>
 
-```
+### Application Development & Tools
 
-I don't chase titles.
-
-I deliver solutions.
-
-Every bug fixed.
-
-Every project completed.
-
-Every lesson learned.
-
-Another package reaches its destination.
-
----
-
-# Chiral Network
-
-```text
-
-Humans don't progress
-
-because they're connected.
-
-They're connected
-
-because someone builds the bridge.
-
-```
-
-That is what I want to become.
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)"/>
+\</p>
 
 ---
 
-# Current Destination
+## 📚 Currently Learning
 
-```
-Destination Unknown
-
-Estimated Time
-
-∞
-```
-
-Because the destination was never the point.
-
-The next delivery is.
+- Data Structures & Algorithms
+- System Design and Low-Level Design
+- Database Internals and Query Optimization
+- Distributed Systems and Microservices
+- API Design and Backend Architecture
+- Agentic AI and Model Context Protocol (MCP)
 
 ---
 
-# Likes
+## 📊 GitHub Activity
 
-```
-Coffee
-
-Rain
-
-Quiet
-
-Impossible Problems
-
-Clean Architecture
-
-Learning New Things
-```
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Asadullah2412&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Asadullah2412\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Asadullah2412&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Asadullah2412\&layout=compact\&theme=github_dark\&hide_border=true)" height="165"/>
+\</p>
 
 ---
 
-# Dislikes
+## 🤝 Let's Connect
 
-```
-Abandoned Projects
+I'm interested in connecting with engineers, developers, and teams working on backend infrastructure, AI systems, and practical software engineering.
 
-Untested Code
-
-Ego
-
-Giving Up
-```
+- **GitHub:** [Asadullah2412](https://github.com/Asadullah2412)
+- **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/mohammad-asadullah-a79077217/))
 
 ---
 
-# Current Cargo
+\<p align="center">
+&#x20; \<i>"Wake up → Learn → Code → Debug → Repeat."\</i>
+\</p>
 
-```
-STATUS
-
-██████████████████░░
-
-Building systems that survive
-
-long after they're deployed.
-```
-
----
-
-<div align="center">
-
-## "Tomorrow is in your hands."
-
-Keep on keeping on.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/>
-
-</div>
+\<p align="center">
+&#x20; Building systems, one problem at a time. 🚀
+\</p>
